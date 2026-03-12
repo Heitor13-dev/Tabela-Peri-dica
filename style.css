@@ -1,0 +1,137 @@
+* {box-sizing: border-box;
+margin: 0;}
+
+body {background-image: url(plain-black-background.jpg);}
+
+table{width: 100%;
+    height: 100vh;
+}
+
+    td{border: solid 1px;
+    width: 5%;
+height: 8vh;
+text-align: center;
+border-radius: 10%;
+}
+.borderless {border: none}
+
+
+.meu-icone:hover {
+     transition: transform 0.3s ease, color 0.3s ease;
+    cursor: pointer;
+  transform: scale(1.15); 
+  background-color: rgb(0, 0, 0);
+}
+
+.color{
+  text-align: middle;
+  color: aliceblue;
+  font-size: 10px;
+}
+
+.quadrado{
+width: 15px;
+height: 15px;
+background-color: rgb(185, 22, 250);
+display: inline-block;
+margin-right: 10px;
+vertical-align: middle;
+}
+
+.quadrado2{
+width: 15px;
+height: 15px;
+background-color: rgb(7, 247, 147);
+display: inline-block;
+margin-right: 10px;
+vertical-align: middle;
+}
+.quadrado3{
+width: 15px;
+height: 15px;
+background-color: rgb(27, 255, 76);
+display: inline-block;
+margin-right: 10px;
+vertical-align: middle;
+}
+.quadrado4{
+width: 15px;
+height: 15px;
+background-color: rgb(89, 78, 241);
+display: inline-block;
+margin-right: 10px;
+vertical-align: middle;
+}
+.quadrado5{
+width: 15px;
+height: 15px;
+background-color: rgb(240, 21, 21);
+display: inline-block;
+margin-right: 10px;
+vertical-align: middle;
+}
+.quadrado6{
+width: 15px;
+height: 15px;
+background-color: deepskyblue;
+display: inline-block;
+margin-right: 10px;
+vertical-align: middle;
+}
+.quadrado7{
+width: 15px;
+height: 15px;
+background-color: rgb(250, 213, 5);
+display: inline-block;
+margin-right: 10px;
+vertical-align: middle;
+}
+.quadrado8{
+width: 15px;
+height: 15px;
+background-color: rgb(7, 30, 238);
+display: inline-block;
+margin-right: 10px;
+vertical-align: middle;
+}
+.quadrado9{
+width: 15px;
+height: 15px;
+background-color:rgb(253, 131, 131);
+display: inline-block;
+margin-right: 10px;
+vertical-align: middle;
+}
+.quadrado10{
+width: 15px;
+height: 15px;
+background-color: rgb(243, 56, 9);
+display: inline-block;
+margin-right: 10px;
+vertical-align: middle;
+}
+
+.alinhamento{
+align-items: left;
+text-align: left;
+color: rgb(249, 250, 252);
+font-size: 15px;
+}
+
+
+
+
+
+
+div{text-align: left;}
+
+.metalalcalino {color: rgb(7, 247, 147);}
+.naometais {color: rgb(185, 22, 250);}
+.gasnobre{color: deepskyblue;}
+.metalalcalinoterros{color: rgb(250, 213, 5);}
+.semimetais{color: rgb(27, 255, 76);}
+.halogenios{color: rgb(7, 30, 238);} 
+.outrosmetais{color: rgb(89, 78, 241);}
+.metaistransicao{color: rgb(253, 131, 131);}
+.lantanideos{color: rgb(240, 21, 21);}
+.acrinidios{color: rgb(243, 56, 9);}
